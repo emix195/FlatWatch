@@ -1,0 +1,25 @@
+# Baza danych
+flats.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Wirtualne środowisko
+.venv/
+venv/
+env/
+
+# Streamlit / lokalne pliki
+.streamlit/
+
+# System / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
